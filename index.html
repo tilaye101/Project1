@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>Insta-Spot</title>
+</head>
+<body>
+    <header> 
+        <img src = "imgs/logo.png" id = "logo">
+    </header>
+    <main>
+        <section class = "profile">
+            <div id = "profile-img">
+                <img src = "imgs/header.png.png" id = "header-img">
+            </div>
+            <div id = "profile-info"> 
+                <h3>Bessie Coleman</h3>
+                <p> Civil Aviator</p>
+                 <p id = "edit-profile1" onclick = "editProfile()">
+                    <img src = "imgs/pencil.png" id = "edit-icon">
+                    Edit Profile
+                </p>
+            </div>
+            <div class = "header-button">
+                <button> + New Post</button>
+            </div>
+           
+        </section>
+        
+        <section class = "post1">
+            <div>
+                <img src = "imgs/img1.png" class = "post-img">
+                <div>
+                    <p>Val Thorens</p>
+                    <button><i class="bi bi-suit-heart"></i></button>
+                </div>
+            </div>
+
+             <div>
+                <img src="imgs/img2.png" class = "post-img">
+                <div>
+                    <p>Restaurant terrace</p>
+                    <button><i class="bi bi-suit-heart"></i></button>
+                </div>
+            </div>
+
+             <div>
+                <img src="imgs/img3.png" class = "post-img">
+                <div>
+                    <p>An outdoor cafe</p>
+                    <button><i class="bi bi-suit-heart"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section class = "post1">
+            <div>
+                <img src="imgs/img4.png" class = "post-img">
+                <div>
+                    <p>A very long bridge, over the forest...</p>
+                    <button><i class="bi bi-suit-heart"></i></button>
+                </div>
+            </div>
+
+             <div>
+                <img src="imgs/img5.png" class = "post-img">
+                <div>
+                    <p>Tunnel with morning light</p>
+                    <button><i class="bi bi-suit-heart"></i></button>
+                </div>
+            </div>
+
+             <div>
+                <img src="imgs/img6.png" class = "post-img">
+                <div>
+                    <p>Mountain House</p>
+                    <button><i class="bi bi-suit-heart"></i></button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 SPOTS</p>
+    </footer>
+</body>
+<script>
+    function editProfile() {
+        document.querySelector("#profile-info").innerHTML = `
+           <h3 class = "profile-name">Aliaune Damala Bouga Time Bongo Puru Nacka Lu Lu Lu Badara Akon...</h3>
+                <p class = "profile-bio">Known mononymously as Akon (/ˈeɪkɒn/), is a Senegalese-American singer, record producer, and entrepreneur. An influential figure in modern world...</p>
+                <p id = "edit-profle">
+                    <img src = "imgs/pencil.png" id = "edit-icon">
+                    Edit Profile
+                </p>
+        `;
+    }
+
+</script>
+</html>
